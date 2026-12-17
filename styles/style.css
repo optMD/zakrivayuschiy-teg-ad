@@ -255,7 +255,8 @@ button {
 
 .dialog__text {
   font-family: var(--accent-font), monospace;
-  font-size: 14px; line-height: 1.5;
+  font-size: 14px; 
+  line-height: 1.5;
   text-transform: uppercase;
 }
 
