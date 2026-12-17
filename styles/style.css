@@ -83,21 +83,27 @@
 .card__image--2 {
   filter: grayscale(1);
 }
+
 .card__image--3 {
   filter: saturate(2.4) contrast(1.25);
 }
+
 .card__image--4 {
   filter: hue-rotate(70deg);
 }
+
 .card__image--5 {
   filter: sepia(.75) hue-rotate(50deg);
 }
+
 .card__image--6 {
   filter: brightness(.55) contrast(1.8);
 }
+
 .card__image--7 {
   filter: blur(5px) saturate(1.5);
 }
+
 .card__image--8 {
   filter: sepia(.6) hue-rotate(210deg) contrast(1.4);
 }
@@ -133,6 +139,7 @@
 .card__content p + p {
   margin-block-start: 27px;
 }
+
 .card__actions {
   display: flex;
   align-items: center;
@@ -144,6 +151,7 @@
 button {
   cursor: pointer;
 }
+
 .button {
   position: relative;
   display: flex;
@@ -158,6 +166,7 @@ button {
   line-height: 1;
   transition: box-shadow .3s ease;
 }
+
 .button::before {
   position: absolute;
   inset: 0;
@@ -166,23 +175,29 @@ button {
   transform: translateX(-101%);
   transition: transform .5s ease-in-out;
 }
+
 .button:hover::before {
   transform: translateX(0);
 }
+
 .button:focus {
   outline: none;
 }
+
 .button:focus-visible {
   box-shadow: 2px 2px 0 var(--accent-color);
 }
+
 .button__text, .floppy-icon {
   position: relative;
   z-index: 1;
   mix-blend-mode: difference;
 }
+
 .card__like-button {
   inline-size: 130px; block-size: 38px;
 }
+
 .card__icon-button {
   display: grid;
   place-items: center;
@@ -193,21 +208,26 @@ button {
   background: transparent;
   transition: border-color .3s ease;
 }
+
 .card__icon-button:focus {
   outline: none;
 }
+
 .card__icon-button:focus-visible {
   border-color: var(--accent-color);
 }
+
 .save-button {
   min-inline-size: 335px;
   min-block-size: 55px;
   gap: 8px;
   padding: 15px 20px;
 }
+
 .floppy-icon {
   flex: none;
 }
+
 .dialog {
   inline-size: min(353px, calc(100% - 32px));
   padding: 30px;
@@ -215,30 +235,53 @@ button {
   background: var(--paper-color);
   color: var(--accent-color);
 }
+
 .dialog[open] {
   display: grid; gap: 30px;
 }
+
 .dialog::backdrop {
   background: rgb(0 0 0 / .75);
 }
+
 .dialog__content {
   display: grid; grid-template-columns: 39px 1fr; align-items: center; gap: 20px;
 }
+
 .dialog__text {
   font-family: var(--accent-font), monospace; font-size: 14px; line-height: 1.5; text-transform: uppercase;
 }
+
 .dialog__button {
   inline-size: 100%; block-size: 38px;
 }
 
 @media (width <= 375px) {
-  :root { --content-width: 100%; }
-  .header { margin-block: 100px; padding-block: 120px; }
-  .header__logo { font-size: clamp(39px, 13vw, 49px); }
-  .header__title { font-size: 14px; }
-  .card__title { padding-inline: 10px; }
-  .card__content { padding: 25px; }
-  .card__label { inset-inline-end: 10px; font-size: 14px; }
-  .save-button { flex-direction: column; min-inline-size: 310px; }
-  .floppy-icon { inline-size: 28px; block-size: 28px; }
+  :root {
+    --content-width: 100%;
+  }
+  .header {
+    margin-block: 100px; padding-block: 120px;
+  }
+  .header__logo {
+    font-size: clamp(39px, 13vw, 49px);
+  }
+  .header__title {
+    font-size: 14px;
+  }
+  .card__title {
+    padding-inline: 10px;
+  }
+  .card__content {
+    padding: 25px;
+  }
+  .card__label {
+    inset-inline-end: 10px; font-size: 14px;
+  }
+  .save-button {
+    flex-direction: column; min-inline-size: 310px;
+  }
+  .floppy-icon {
+    inline-size: 28px; block-size: 28px;
+  }
 }
